@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**App:** Wallpaper
+**App:** Silly Smile Live Wallpaper 4K
 
 ## Data we collect
 
